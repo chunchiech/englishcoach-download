@@ -104,7 +104,7 @@ a {
 
 .brand-icon {
   border-radius: 10px;
-  object-fit: contain;
+  object-fit: cover;
 }
 
 .header-actions {
@@ -197,16 +197,16 @@ a {
 
 .hero-title {
   margin: 0 0 1rem;
-  font-size: clamp(1.85rem, 5.5vw, 3rem);
-  line-height: 1.2;
+  font-size: clamp(1.78rem, 5.2vw, 2.85rem);
+  line-height: 1.22;
   font-weight: 800;
   letter-spacing: -0.025em;
   color: var(--purple-950);
 }
 
 .hero-subtitle {
-  margin: 0 auto 1.75rem;
-  max-width: 560px;
+  margin: 0 auto 1.6rem;
+  max-width: 580px;
   font-size: 1.02rem;
   color: var(--text-muted);
 }
@@ -268,10 +268,17 @@ a {
   font-weight: 700;
 }
 
+.hero-highlight {
+  margin: 1rem 0 0;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--purple-800);
+}
+
 .device-hint {
-  margin: 0.9rem 0 0;
+  margin: 0.45rem 0 0;
   min-height: 1.3em;
-  font-size: 0.86rem;
+  font-size: 0.85rem;
   color: var(--purple-700);
   font-weight: 600;
 }
@@ -296,15 +303,17 @@ a {
 }
 
 .mascot-img {
-  width: 240px;
+  width: 220px;
   height: auto;
   aspect-ratio: 1 / 1;
-  object-fit: contain;
+  object-fit: cover;
+  border-radius: 24%;
+  box-shadow: 0 12px 28px rgba(76, 29, 149, 0.2);
   animation: floatSlow 4.5s ease-in-out infinite;
 }
 
 .mascot-caption {
-  margin-top: 0.65rem;
+  margin-top: 0.9rem;
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
@@ -335,7 +344,7 @@ a {
 
 /* Features */
 .features {
-  padding: 2.5rem 0 3.25rem;
+  padding: 2.5rem 0 3rem;
 }
 
 .section-header {
@@ -390,7 +399,7 @@ a {
 
 .feature-card h3 {
   margin: 0 0 0.45rem;
-  font-size: 1.1rem;
+  font-size: 1.08rem;
   font-weight: 700;
   color: var(--purple-900);
 }
@@ -399,6 +408,44 @@ a {
   margin: 0;
   font-size: 0.95rem;
   color: var(--text-muted);
+}
+
+/* Real App Screenshots */
+.screenshots {
+  padding: 1rem 0 3.25rem;
+}
+
+.screenshots-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  justify-items: center;
+}
+
+.screenshot-card {
+  margin: 0;
+  width: 100%;
+  max-width: 290px;
+  background: var(--surface);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-lg);
+  padding: 0.85rem;
+  box-shadow: var(--shadow-sm);
+  text-align: center;
+}
+
+.screenshot-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 18px;
+  border: 1px solid var(--border-soft);
+}
+
+.screenshot-card figcaption {
+  margin-top: 0.75rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--purple-900);
 }
 
 /* CTA Banner */
@@ -421,7 +468,7 @@ a {
 
 .cta-copy h2 {
   margin: 0 0 0.4rem;
-  font-size: clamp(1.4rem, 4vw, 1.9rem);
+  font-size: clamp(1.38rem, 4vw, 1.85rem);
 }
 
 .cta-copy p {
@@ -519,7 +566,7 @@ a {
 
 .footer-icon {
   border-radius: 8px;
-  object-fit: contain;
+  object-fit: cover;
 }
 
 .footer-links {
@@ -553,8 +600,13 @@ a {
     gap: 1.25rem;
   }
 
+  .screenshots-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+  }
+
   .mascot-img {
-    width: 270px;
+    width: 245px;
     height: auto;
   }
 }
